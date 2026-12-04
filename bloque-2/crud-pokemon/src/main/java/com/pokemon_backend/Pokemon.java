@@ -1,4 +1,4 @@
-package org.example.crudpokemon;
+package com.pokemon_backend;
 
 public class Pokemon {
 
