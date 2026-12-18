@@ -10,6 +10,15 @@ public class Pokemon {
     private int weight;
 
     public Pokemon() {
+
+    }
+
+    public Pokemon(String name, String type, int baseExperience, int order, int weight) {
+        this.name = name;
+        this.type = type;
+        this.baseExperience = baseExperience;
+        this.order = order;
+        this.weight = weight;
     }
 
     public Pokemon(int id, String name, String type, int baseExperience, int order, int weight) {

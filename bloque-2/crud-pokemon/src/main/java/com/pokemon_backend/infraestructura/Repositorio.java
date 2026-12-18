@@ -19,7 +19,7 @@ public class Repositorio {
     @PostConstruct
     public void init() {
         String sql = "CREATE TABLE IF NOT EXISTS pokemons (" +
-                "id INTEGER PRIMARY KEY, " +
+                "id INTEGER PRIMARY KEY AUTOINCREMENT, " +
                 "name TEXT, " +
                 "type TEXT, " +
                 "base_experience INTEGER, " +
@@ -29,10 +29,9 @@ public class Repositorio {
     }
 
     public void createPokemon(Pokemon pokemon) {
-        String sql = "INSERT INTO pokemons (id, name, type, base_experience, pokemon_order, weight) VALUES (?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO pokemons (name, type, base_experience, pokemon_order, weight) VALUES (?, ?, ?, ?, ?)";
         jdbcTemplate.update(
                 sql,
-                pokemon.getId(),
                 pokemon.getName(),
                 pokemon.getType(),
                 pokemon.getBaseExperience(),
